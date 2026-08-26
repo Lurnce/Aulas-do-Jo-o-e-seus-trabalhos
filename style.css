@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    padding: 30px;
+    text-align: center;
+    background-color: #222;
+}
+
+h1 {
+    color: white;
+    font-family: Georgia, serif;
+}
+
+/* ÁGUA */
+
+.agua {
+    background-color: #3498db;
+    color: rgb(39, 42, 185);
+    font-family: Arial, sans-serif;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 20px;
+}
+.terra {
+    background-color: #3498db;
+    color: rgb(71, 38, 11);
+    font-family: Arial, sans-serif;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 20px;
+}
+.ar {
+    background-color: #3498db;
+    color: rgb(162, 209, 177);
+    font-family: Arial, sans-serif;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 20px;
+}
+.fogo {
+    background-color: #3498db;
+    color: rgb(121, 19, 19);
+    font-family: Arial, sans-serif;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 20px;
+}
